@@ -2,7 +2,7 @@
 [ERD 바로가기](https://github.com/f-lab-edu/BlackSwan/wiki/1.-ERD-(DB-설계))
 
 ## API 명세서
-[API 명세서 바로가기](https://app.gitbook.com/s/Wn4unLDAxM8zu78z4Dsc/reference/ward-stduy-api-reference)
+[API 명세서 바로가기](https://seonggon-do.gitbook.io/ward-study-api-docs/)
 
 ## UseCase : 기능 구현 사전 설계
 
