@@ -1,8 +1,8 @@
 ## 1. ERD
 [ERD 바로가기](https://github.com/f-lab-edu/BlackSwan/wiki/1.-ERD-(DB-설계))
 
-## 2. API 명세서
-[API 명세서 바로가기](https://seonggon-do.gitbook.io/ward-study-api-docs/reference/ward-stduy-api-reference)
+## 2. API 명세서(postman 사용)
+[API 명세서 바로가기](https://documenter.getpostman.com/view/14757100/2s8YzMY5fG)
 
 ## 3. UseCase : 기능 구현 사전 설계
 
